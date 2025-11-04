@@ -1,0 +1,71 @@
+2025-10-21 23:24:37,719 - INFO - run_pipeline - سيتم حفظ سجلات هذه العملية في الملف: /home/mahdi/projects/my_ai_assistant/logs/pipeline_run_2025-10-21_23-24-37.log
+2025-10-21 23:24:37,719 - INFO - run_pipeline - ==================================================
+🚀 بدء عملية المعالجة الذكية (التزايدية)...
+==================================================
+2025-10-21 23:24:37,719 - INFO - run_pipeline - --- المرحلة 1: التحقق من الملفات ---
+2025-10-21 23:24:37,719 - INFO - run_pipeline - ✔️ [للمعالجة] ملف جديد أو محدث: CNN.pdf
+2025-10-21 23:24:37,719 - INFO - run_pipeline - ✔️ [للمعالجة] ملف جديد أو محدث: person.txt
+2025-10-21 23:24:37,719 - INFO - run_pipeline - ✔️ [للمعالجة] ملف جديد أو محدث: project.docx
+2025-10-21 23:24:37,719 - INFO - run_pipeline - 
+--- المرحلة 2: معالجة الملفات المحددة ---
+2025-10-21 23:24:37,719 - INFO - pipeline - بدء معالجة الملف: CNN.pdf للنظام: [university_alpha]
+2025-10-21 23:24:40,147 - INFO - pikepdf._core - pikepdf C++ to Python logger bridge initialized
+2025-10-21 23:24:43,981 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,026 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,078 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,106 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,110 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,114 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,119 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,145 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,164 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,170 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,174 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,194 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,213 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,219 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,223 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,225 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,226 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,245 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,245 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,245 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,251 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,273 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,274 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,274 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,282 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,282 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,282 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,319 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,320 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,327 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,334 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,358 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,378 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,384 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,419 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,425 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,455 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,463 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,463 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,504 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,504 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,760 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,819 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,828 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,851 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,860 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,886 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:44,986 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,004 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,004 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,006 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,060 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,060 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,066 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,228 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,240 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:45,244 - WARNING - unstructured - No features in text.
+2025-10-21 23:24:47,227 - INFO - pipeline - الخطة 'ب' (PDF): تحويل 37 صفحة إلى صور.
+2025-10-21 23:24:47,721 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور (قد يستغرق هذا وقتاً طويلاً)...

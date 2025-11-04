@@ -1,0 +1,75 @@
+2025-10-21 23:30:26,962 - INFO - extraction_pipeline - ==================================================
+🚀 بدء مرحلة الاستخلاص فقط...
+==================================================
+2025-10-21 23:30:26,962 - INFO - extraction_pipeline - 
+--- المسح داخل مجلد النظام: [university_alpha] ---
+2025-10-21 23:30:26,962 - INFO - extraction_pipeline - --- بدء استخلاص الملف: CNN.pdf ---
+2025-10-21 23:30:28,690 - INFO - pikepdf._core - pikepdf C++ to Python logger bridge initialized
+2025-10-21 23:30:32,500 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,556 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,610 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,633 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,637 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,640 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,644 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,668 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,686 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,691 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,695 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,713 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,731 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,737 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,741 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,743 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,744 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,761 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,761 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,761 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,766 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,786 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,787 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,787 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,795 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,795 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,795 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,830 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,830 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,836 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,843 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,867 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,885 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,890 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,923 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,928 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,956 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,964 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:32,964 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,000 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,000 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,233 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,287 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,295 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,315 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,323 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,346 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,437 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,454 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,454 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,455 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,506 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,507 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,512 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,670 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,681 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:33,685 - WARNING - unstructured - No features in text.
+2025-10-21 23:30:35,722 - INFO - extraction_pipeline - ✅ اكتمل استخلاص الملف CNN.pdf. تم حفظ النتائج في: /home/mahdi/projects/my_ai_assistant/intermediate_outputs/university_alpha_CNN.json
+2025-10-21 23:30:35,722 - INFO - extraction_pipeline -    > ملخص: 519 نص، 0 جدول، 37 صورة.
+2025-10-21 23:30:35,722 - INFO - extraction_pipeline - 
+--- المسح داخل مجلد النظام: [perfume_shop_01] ---
+2025-10-21 23:30:35,722 - INFO - extraction_pipeline - --- بدء استخلاص الملف: person.txt ---
+2025-10-21 23:30:35,790 - INFO - extraction_pipeline - ✅ اكتمل استخلاص الملف person.txt. تم حفظ النتائج في: /home/mahdi/projects/my_ai_assistant/intermediate_outputs/perfume_shop_01_person.json
+2025-10-21 23:30:35,790 - INFO - extraction_pipeline -    > ملخص: 33 نص، 0 جدول، 0 صورة.
+2025-10-21 23:30:35,790 - INFO - extraction_pipeline - --- بدء استخلاص الملف: project.docx ---
+2025-10-21 23:30:37,106 - INFO - extraction_pipeline - الخطة 'ج' نجحت: تم استخلاص 73 صورة من DOCX.
+2025-10-21 23:30:37,157 - INFO - extraction_pipeline - ✅ اكتمل استخلاص الملف project.docx. تم حفظ النتائج في: /home/mahdi/projects/my_ai_assistant/intermediate_outputs/perfume_shop_01_project.json
+2025-10-21 23:30:37,157 - INFO - extraction_pipeline -    > ملخص: 524 نص، 35 جدول، 73 صورة.

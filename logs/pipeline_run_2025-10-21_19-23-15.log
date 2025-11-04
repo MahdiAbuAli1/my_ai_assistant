@@ -1,0 +1,11 @@
+2025-10-21 19:23:15,819 - INFO - run_pipeline - سيتم حفظ سجلات هذه العملية في الملف: /home/mahdi/projects/my_ai_assistant/logs/pipeline_run_2025-10-21_19-23-15.log
+2025-10-21 19:23:15,819 - INFO - run_pipeline - بدء مسح مجلدات المصادر للبحث عن ملفات للمعالجة...
+2025-10-21 19:23:15,819 - INFO - run_pipeline - المسح داخل مجلد النظام: [university_alpha]
+2025-10-21 19:23:15,819 - INFO - pipeline - بدء معالجة الملف: CNN.pdf للنظام: [university_alpha]
+2025-10-21 19:23:18,658 - INFO - <frozen importlib - pikepdf C++ to Python logger bridge initialized
+2025-10-21 19:25:23,340 - INFO - layout - Reading PDF for file: /home/mahdi/projects/my_ai_assistant/data_sources/university_alpha/CNN.pdf ...
+2025-10-21 19:25:58,958 - ERROR - pipeline - فشل استخلاص الملف /home/mahdi/projects/my_ai_assistant/data_sources/university_alpha/CNN.pdf. الخطأ: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-10-21 19:25:58,959 - INFO - run_pipeline - المسح داخل مجلد النظام: [perfume_shop_01]
+2025-10-21 19:25:58,959 - INFO - pipeline - بدء معالجة الملف: person.txt للنظام: [perfume_shop_01]
+2025-10-21 19:25:59,352 - INFO - pipeline - [الاستخلاص] تم العثور على: 2 قطعة نص، 0 جدول، 0 صورة.
+2025-10-21 19:25:59,352 - INFO - pipeline - [التلخيص] بدء تلخيص النصوص والجداول ووصف الصور...

@@ -1,0 +1,10 @@
+2025-10-24 23:01:56,607 - INFO - ingestion_pipeline - ==================================================
+🚀 بدء المرحلة الثالثة: التخزين الذكي...
+==================================================
+2025-10-24 23:01:56,872 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:01:56,977 - INFO - ingestion_pipeline - ✅ تم تهيئة قواعد البيانات بنجاح.
+2025-10-24 23:01:56,977 - INFO - ingestion_pipeline - ✅ تم تهيئة قاطع النصوص الذكي.
+2025-10-24 23:01:56,977 - INFO - ingestion_pipeline - 🔍 تم العثور على 3 ملفات جديدة تحتاج إلى تخزين.
+2025-10-24 23:01:57,325 - INFO - ingestion_pipeline - 💾 بدء تخزين 1221 قطعة محتوى أصلي و 6392 قطعة متجهة...
+2025-10-24 23:01:57,411 - INFO - ingestion_pipeline -    > ✅ اكتمل تخزين المحتوى الأصلي في مخزن المستندات.
+2025-10-24 23:01:58,129 - ERROR - ingestion_pipeline - ❌ حدث خطأ فادح أثناء عملية التخزين: Error raised by inference API HTTP code: 500, {"error":"llama runner process has terminated: signal: aborted (core dumped) "}

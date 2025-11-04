@@ -1,0 +1,19 @@
+2025-10-21 19:49:41,185 - INFO - run_pipeline - سيتم حفظ سجلات هذه العملية في الملف: /home/mahdi/projects/my_ai_assistant/logs/pipeline_run_2025-10-21_19-49-41.log
+2025-10-21 19:49:41,185 - INFO - run_pipeline - بدء مسح مجلدات المصادر للبحث عن ملفات للمعالجة...
+2025-10-21 19:49:41,185 - INFO - run_pipeline - المسح داخل مجلد النظام: [university_alpha]
+2025-10-21 19:49:41,185 - INFO - pipeline - بدء معالجة الملف: CNN.pdf للنظام: [university_alpha]
+2025-10-21 19:49:41,185 - INFO - pipeline - تم اكتشاف ملف PDF. استخدام استراتيجية الاستخلاص المتقدمة (hi_res).
+2025-10-21 19:49:41,187 - INFO - <frozen importlib - pikepdf C++ to Python logger bridge initialized
+2025-10-21 19:49:46,675 - INFO - layout - Reading PDF for file: /home/mahdi/projects/my_ai_assistant/data_sources/university_alpha/CNN.pdf ...
+2025-10-21 19:50:24,343 - INFO - tables - Loading the Table agent ...
+2025-10-21 19:50:25,133 - INFO - tables - Loading the table structure model ...
+2025-10-21 19:53:57,167 - INFO - _builder - Loading pretrained weights from Hugging Face hub (timm/resnet18.a1_in1k)
+2025-10-21 19:55:11,142 - INFO - _hub - [timm/resnet18.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-10-21 19:55:11,162 - INFO - _builder - Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2025-10-21 19:56:25,305 - INFO - pipeline - [الاستخلاص المتقدم] تم العثور على: 24 قطعة نص، 0 جدول HTML، 0 صورة.
+2025-10-21 19:56:25,305 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور...
+2025-10-21 20:03:44,792 - INFO - pipeline - تم إثراء/وصف 24 قطعة نص، 0 جدول، و 0 صورة.
+2025-10-21 20:03:44,793 - INFO - pipeline - تم تجهيز 24 عنصر للتخزين.
+2025-10-21 20:03:44,795 - INFO - run_pipeline - المسح داخل مجلد النظام: [perfume_shop_01]
+2025-10-21 20:03:44,795 - INFO - pipeline - بدء معالجة الملف: person.txt للنظام: [perfume_shop_01]
+2025-10-21 20:03:44,795 - INFO - pipeline - تم اكتشاف ملف من نوع آخر. استخدام استراتيجية الاستخلاص العامة.

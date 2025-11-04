@@ -1,0 +1,10 @@
+2025-10-24 18:57:01,409 - INFO - ingestion_pipeline - ==================================================
+🚀 بدء المرحلة الثالثة: التخزين الذكي...
+==================================================
+2025-10-24 18:57:01,690 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 18:57:01,928 - INFO - ingestion_pipeline - ✅ تم تهيئة قواعد البيانات بنجاح.
+2025-10-24 18:57:01,928 - INFO - ingestion_pipeline - ✅ تم تهيئة قاطع النصوص الذكي.
+2025-10-24 18:57:01,928 - INFO - ingestion_pipeline - 🔍 تم العثور على 3 ملفات جديدة تحتاج إلى تخزين.
+2025-10-24 18:57:02,285 - INFO - ingestion_pipeline - 💾 بدء تخزين 1221 قطعة محتوى أصلي و 6392 قطعة متجهة...
+2025-10-24 18:57:02,372 - INFO - ingestion_pipeline -    > ✅ اكتمل تخزين المحتوى الأصلي في مخزن المستندات.
+2025-10-24 20:43:10,877 - ERROR - ingestion_pipeline - ❌ حدث خطأ فادح أثناء عملية التخزين: Error raised by inference endpoint: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

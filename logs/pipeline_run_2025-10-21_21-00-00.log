@@ -1,0 +1,21 @@
+2025-10-21 21:00:00,335 - INFO - run_pipeline - سيتم حفظ سجلات هذه العملية في الملف: /home/mahdi/projects/my_ai_assistant/logs/pipeline_run_2025-10-21_21-00-00.log
+2025-10-21 21:00:00,335 - INFO - run_pipeline - سيتم حفظ نتائج المراجعة (debug outputs) في المجلد: /home/mahdi/projects/my_ai_assistant/debug_outputs
+2025-10-21 21:00:00,335 - INFO - run_pipeline - ==================================================
+2025-10-21 21:00:00,335 - INFO - run_pipeline - 🚀 بدء المرحلة الأولى: مسح ومعالجة الملفات المصدر...
+2025-10-21 21:00:00,335 - INFO - run_pipeline - ==================================================
+2025-10-21 21:00:00,335 - INFO - run_pipeline - 
+--- المسح داخل مجلد النظام: [university_alpha] ---
+2025-10-21 21:00:00,335 - INFO - pipeline - بدء معالجة الملف: CNN.pdf للنظام: [university_alpha]
+2025-10-21 21:00:00,335 - INFO - pipeline - تم اكتشاف ملف PDF. استخدام استراتيجية الاستخلاص المتقدمة (hi_res).
+2025-10-21 21:00:00,338 - INFO - pikepdf._core - pikepdf C++ to Python logger bridge initialized
+2025-10-21 21:00:05,238 - INFO - unstructured_inference - Reading PDF for file: /home/mahdi/projects/my_ai_assistant/data_sources/university_alpha/CNN.pdf ...
+2025-10-21 21:00:33,242 - INFO - unstructured_inference - Loading the Table agent ...
+2025-10-21 21:00:33,929 - INFO - unstructured_inference - Loading the table structure model ...
+2025-10-21 21:00:34,753 - INFO - timm.models._builder - Loading pretrained weights from Hugging Face hub (timm/resnet18.a1_in1k)
+2025-10-21 21:00:35,057 - INFO - timm.models._hub - [timm/resnet18.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-10-21 21:00:35,059 - INFO - timm.models._builder - Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2025-10-21 21:01:39,226 - INFO - pipeline - [الاستخلاص الأساسي] تم العثور على: 24 قطعة نص، 0 جدول HTML، 0 صورة.
+2025-10-21 21:01:39,227 - WARNING - pipeline - لم يتم استخراج صور من PDF بالطريقة الأساسية. تفعيل الخطة البديلة: تحويل الصفحات إلى صور.
+2025-10-21 21:01:41,043 - INFO - pipeline - الخطة البديلة نجحت: تم استخلاص 37 صورة من صفحات الـ PDF.
+2025-10-21 21:01:41,043 - INFO - pipeline - [الاستخلاص النهائي] المجموع: 24 قطعة نص، 0 جدول HTML، 37 صورة.
+2025-10-21 21:01:41,043 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور...

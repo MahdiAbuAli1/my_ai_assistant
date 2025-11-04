@@ -1,0 +1,8 @@
+2025-10-24 17:27:42,249 - INFO - ingestion_pipeline - ==================================================
+🚀 بدء المرحلة الثالثة: التخزين الذكي...
+==================================================
+2025-10-24 17:27:42,513 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 17:27:42,626 - INFO - ingestion_pipeline - ✅ تم تهيئة قواعد البيانات بنجاح.
+2025-10-24 17:27:42,627 - INFO - ingestion_pipeline - 🔍 تم العثور على 3 ملفات جديدة تحتاج إلى تخزين.
+2025-10-24 17:27:42,924 - INFO - ingestion_pipeline - 💾 بدء تخزين 1221 قطعة معلومات...
+2025-10-24 18:44:47,082 - ERROR - ingestion_pipeline - ❌ حدث خطأ فادح أثناء عملية التخزين: Error raised by inference API HTTP code: 500, {"error":"failed to create new sequence: the input length exceeds the context length"}

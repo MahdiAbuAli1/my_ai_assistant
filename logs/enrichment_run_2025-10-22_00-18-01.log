@@ -1,0 +1,11 @@
+2025-10-22 00:18:01,177 - INFO - enrichment_pipeline - ==================================================
+🚀 بدء مرحلة الإثراء (نسخة الدفعات الصغيرة)...
+==================================================
+2025-10-22 00:18:01,178 - INFO - enrichment_pipeline - 
+--- بدء معالجة الملف: university_alpha_CNN.json ---
+2025-10-22 14:22:54,773 - INFO - enrichment_pipeline - ✅ اكتمل إثراء الملف university_alpha_CNN.json. تم حفظ 556 قطعة معلومات منظمة.
+2025-10-22 14:22:54,773 - INFO - enrichment_pipeline - 
+--- بدء معالجة الملف: perfume_shop_01_person.json ---
+2025-10-22 14:36:32,891 - INFO - enrichment_pipeline - ✅ اكتمل إثراء الملف perfume_shop_01_person.json. تم حفظ 33 قطعة معلومات منظمة.
+2025-10-22 14:36:32,892 - INFO - enrichment_pipeline - 
+--- بدء معالجة الملف: perfume_shop_01_project.json ---

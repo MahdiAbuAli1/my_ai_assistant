@@ -1,0 +1,31 @@
+2025-10-21 20:13:00,957 - INFO - run_pipeline - سيتم حفظ سجلات هذه العملية في الملف: /home/mahdi/projects/my_ai_assistant/logs/pipeline_run_2025-10-21_20-13-00.log
+2025-10-21 20:13:00,957 - INFO - run_pipeline - بدء مسح مجلدات المصادر للبحث عن ملفات للمعالجة...
+2025-10-21 20:13:00,957 - INFO - run_pipeline - المسح داخل مجلد النظام: [university_alpha]
+2025-10-21 20:13:00,957 - INFO - pipeline - بدء معالجة الملف: CNN.pdf للنظام: [university_alpha]
+2025-10-21 20:13:00,957 - INFO - pipeline - تم اكتشاف ملف PDF. استخدام استراتيجية الاستخلاص المتقدمة (hi_res).
+2025-10-21 20:13:00,959 - INFO - <frozen importlib - pikepdf C++ to Python logger bridge initialized
+2025-10-21 20:13:05,979 - INFO - layout - Reading PDF for file: /home/mahdi/projects/my_ai_assistant/data_sources/university_alpha/CNN.pdf ...
+2025-10-21 20:13:34,962 - INFO - tables - Loading the Table agent ...
+2025-10-21 20:13:35,794 - INFO - tables - Loading the table structure model ...
+2025-10-21 20:13:36,725 - INFO - _builder - Loading pretrained weights from Hugging Face hub (timm/resnet18.a1_in1k)
+2025-10-21 20:13:37,011 - INFO - _hub - [timm/resnet18.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-10-21 20:13:37,023 - INFO - _builder - Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2025-10-21 20:14:42,504 - INFO - pipeline - [الاستخلاص] تم العثور على: 24 قطعة نص، 0 جدول HTML، 0 صورة.
+2025-10-21 20:14:42,504 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور...
+2025-10-21 20:19:45,479 - INFO - pipeline - تم إثراء/وصف 24 قطعة نص، 0 جدول، و 0 صورة.
+2025-10-21 20:19:45,480 - INFO - pipeline - اكتملت المعالجة بنجاح. تم تجهيز 24 عنصر للتخزين.
+2025-10-21 20:19:45,480 - INFO - run_pipeline - المسح داخل مجلد النظام: [perfume_shop_01]
+2025-10-21 20:19:45,480 - INFO - pipeline - بدء معالجة الملف: person.txt للنظام: [perfume_shop_01]
+2025-10-21 20:19:45,480 - INFO - pipeline - تم اكتشاف ملف من نوع آخر. استخدام استراتيجية الاستخلاص العامة.
+2025-10-21 20:19:45,524 - INFO - pipeline - [الاستخلاص] تم العثور على: 9 قطعة نص، 0 جدول HTML، 0 صورة.
+2025-10-21 20:19:45,524 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور...
+2025-10-21 20:21:01,226 - INFO - pipeline - تم إثراء/وصف 9 قطعة نص، 0 جدول، و 0 صورة.
+2025-10-21 20:21:01,226 - INFO - pipeline - اكتملت المعالجة بنجاح. تم تجهيز 9 عنصر للتخزين.
+2025-10-21 20:21:01,226 - INFO - pipeline - بدء معالجة الملف: project.docx للنظام: [perfume_shop_01]
+2025-10-21 20:21:01,226 - INFO - pipeline - تم اكتشاف ملف من نوع آخر. استخدام استراتيجية الاستخلاص العامة.
+2025-10-21 20:21:02,505 - INFO - pipeline - [الاستخلاص] تم العثور على: 131 قطعة نص، 37 جدول HTML، 0 صورة.
+2025-10-21 20:21:02,505 - INFO - pipeline - [الإثراء] بدء إثراء النصوص والجداول ووصف الصور...
+2025-10-21 20:44:36,170 - INFO - pipeline - تم إثراء/وصف 131 قطعة نص، 37 جدول، و 0 صورة.
+2025-10-21 20:44:36,181 - INFO - pipeline - اكتملت المعالجة بنجاح. تم تجهيز 168 عنصر للتخزين.
+2025-10-21 20:44:36,751 - INFO - posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-21 20:44:36,966 - INFO - run_pipeline - بدء تخزين 201 عنصر في قواعد البيانات...

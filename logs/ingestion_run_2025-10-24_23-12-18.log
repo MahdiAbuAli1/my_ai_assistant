@@ -1,0 +1,9 @@
+2025-10-24 23:12:18,534 - INFO - ingestion_pipeline - ==================================================
+🚀 بدء المرحلة الثالثة: التخزين الذكي...
+==================================================
+2025-10-24 23:12:18,728 - INFO - chromadb.telemetry.product.posthog - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-10-24 23:12:18,814 - INFO - ingestion_pipeline - ✅ تم تهيئة قواعد البيانات بنجاح.
+2025-10-24 23:12:18,815 - INFO - ingestion_pipeline - ✅ تم تهيئة قاطع النصوص الذكي.
+2025-10-24 23:12:18,815 - INFO - ingestion_pipeline - 🔍 تم العثور على 3 ملفات جديدة تحتاج إلى تخزين.
+2025-10-24 23:12:19,188 - INFO - ingestion_pipeline - 💾 بدء تخزين 1221 قطعة محتوى أصلي و 6392 قطعة متجهة...
+2025-10-24 23:12:19,267 - INFO - ingestion_pipeline -    > ✅ اكتمل تخزين المحتوى الأصلي في مخزن المستندات.
